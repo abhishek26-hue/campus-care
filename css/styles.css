@@ -1862,6 +1862,58 @@ html, body {
   }
 }
 
+@media (max-width: 768px) {
+  .sidebar {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .sidebar .brand {
+    order: 0;
+    padding: 0;
+  }
+
+  .cc-controls.in-sidebar {
+    position: static;
+    top: auto;
+    right: auto;
+    left: auto;
+    z-index: auto;
+    order: 1;
+    width: 100%;
+    max-width: none;
+    box-sizing: border-box;
+    margin: 0;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    gap: 0;
+  }
+
+  .nav {
+    order: 2;
+    flex-wrap: wrap;
+    overflow: visible;
+    margin: 0;
+  }
+
+  .side-foot {
+    order: 3;
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 8px;
+    padding: 8px 0 0;
+  }
+
+  .side-foot .switch {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 8px 12px;
+    border-radius: 6px;
+    background: rgba(255, 255, 255, 0.12);
+  }
+}
+
 /* ---- Desktop / laptop refinements (≥1025px) ---- */
 @media (min-width: 1025px) {
   .main {
